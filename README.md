@@ -1,9 +1,9 @@
-Stoica Vlad-Alexandru
+Name: Stoica Vlad-Alexandru
 
-Bioinformatics
+Subject: Bioinformatics
 
-Gagniuc Paul
+Professor: Gagniuc Paul
 
-Faculty of Engineering in Foreign Languages
+Faculty: Faculty of Engineering in Foreign Languages
 
-National University of Science and Technology Politehnica Bucharest
+University: National University of Science and Technology Politehnica Bucharest
