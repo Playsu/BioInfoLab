@@ -1,0 +1,5 @@
+We did exercises at the board
+
++ 
+S = AABCAAAEABBCAEAECDADDBCACCADECABBBCE
+Extract the transition probabilities, make a transition matrix, start the machine in any state, show a chart with the trends that result from this machine when the initial vector is 1 for A,B,C,D,E
